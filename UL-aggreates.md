@@ -66,15 +66,17 @@ member A in their contacts are on the FollowingList of member A
 
 This is the list that member A when broadcasting changes.
 
+## Peer
+
+An *Actor* on another *Instance*. 
+
+One could think of them as *Remote Members*, *Foreign Members* or *Remote participants*. We call them Peers, because *Instance Y* may not be Flockingbird and/or may not call their registered 'users' by the name of *Members*. 
+
 ## Actor
 
 Representing anyone participating in the flockingbird network.
 
-Every Member of *Instance X* is also an Actor. For other members of *Instance X*, this actor is just a *Member*.
-
-For a Member on *Instance X*, a profile on Instance Y is not a *Member*, but an *Actor*. One could think of them as *Remote Members*, *Foreign Members* or *Remote participants*. We call them Actors, because *Instance Y* may not be Flockingbird and/or may not call their registered participants *Members*. 
-
-Actors are, in short, the group containing both any members of our instance, and any participants of another instance.
+Actors are the group containing both any members of our instance, and any peer of another instance.
 
 ## PrivateContact
 
