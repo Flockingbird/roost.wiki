@@ -1,6 +1,4 @@
-# [Aggregate
-Roots](https://en.wikipedia.org/wiki/Domain-driven_design#aggregate_root)
-and domain models
+# [AggregateRoots](https://en.wikipedia.org/wiki/Domain-driven_design#aggregate_root) and domain models
 
 The domain model is not set in stone, and as such will always differ at
 least a bit from actual implementation: not everything is implemented
@@ -35,7 +33,6 @@ The primary key, in form of @{username}@{instance-fqdn}. e.g.
 TBD: "handle" is confusing, as it is also a verb: "to handle X"; what is
 a better userfriendly name?
 
-
 ### Has Name
 
 Optional public name for the person. E.g. a real name.
@@ -68,6 +65,16 @@ A SortedList with members following this member: members who have
 member A in their contacts are on the FollowingList of member A
 
 This is the list that member A when broadcasting changes.
+
+## Actor
+
+Representing anyone participating in the flockingbird network.
+
+Every Member of *Instance X* is also an Actor. For other members of *Instance X*, this actor is just a *Member*.
+
+For a Member on *Instance X*, a profile on Instance Y is not a *Member*, but an *Actor*. One could think of them as *Remote Members*, *Foreign Members* or *Remote participants*. We call them Actors, because *Instance Y* may not be Flockingbird and/or may not call their registered participants *Members*. 
+
+Actors are, in short, the group containing both any members of our instance, and any participants of another instance.
 
 ## PrivateContact
 
