@@ -10,7 +10,7 @@ Root Aggregates describes the root models and their components: the
 Domain Model. Events describe the activity and their meaning. Components
 the software architecture, such as services deamons and their role.
 
-* [Root Aggregates](UL-aggregates.md)
-* [Events](UL-events.md)
-* [Components](UL-components.md)
+* [Root Aggregates](UL-aggregates)
+* [Events](UL-events)
+* [Components](UL-components)
 
